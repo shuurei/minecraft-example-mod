@@ -1,0 +1,64 @@
+{
+    "item.examplemod.lunarium": "Lunarium",
+    "item.examplemod.raw_lunarium": "Raw Lunarium",
+    "item.examplemod.chisel": "Chisel",
+    "item.examplemod.kohlrabi": "Kohlrabi",
+    "item.examplemod.aurora_ashes": "Aurora Ashes",
+
+    "effect.examplemod.slimey": "Slimey",
+    "item.minecraft.potion.effect.slimey_potion": "Slimey Potion",
+    "item.minecraft.splash_potion.effect.slimey_potion": "Slimey Splash Potion",
+    "item.minecraft.lingering_potion.effect.slimey_potion": "Slimey Lingering Potion",
+
+    "item.examplemod.bar_brawl_music_disc": "Bar Brawl Music Disk",
+    "item.examplemod.bar_brawl_music_disc.desc": "Bryan Tech - Bar Brawl",
+
+    "painting.examplemod.world.title": "World",
+    "painting.examplemod.world.author": "NanoAttack",
+    "painting.examplemod.shrimp.title": "Shrimp",
+    "painting.examplemod.shrimp.author": "NanoAttack",
+    "painting.examplemod.saw_them.title": "Saw Them",
+    "painting.examplemod.saw_them.author": "NanoAttack",
+
+    "item.examplemod.lunarium_sword": "Lunarium Sword",
+    "item.examplemod.lunarium_pickaxe": "Lunarium Pickaxe",
+    "item.examplemod.lunarium_axe": "Lunarium Axe",
+    "item.examplemod.lunarium_shovel": "Lunarium Shovel",
+    "item.examplemod.lunarium_hoe": "Lunarium Hoe",
+    "item.examplemod.lunarium_hammer": "Lunarium Hammer",
+    "item.examplemod.lunarium_bow": "Lunarium Bow",
+
+    "item.examplemod.lunarium_helmet": "Lunarium Helmet",
+    "item.examplemod.lunarium_chestplate": "Lunarium Chestplate",
+    "item.examplemod.lunarium_leggings": "Lunarium Leggings",
+    "item.examplemod.lunarium_boots": "Lunarium Boots",
+
+    "item.examplemod.lunarium_horse_armor": "Lunarium Horse Armor",
+
+    "block.examplemod.lunarium_ore": "Lunarium Ore",
+    "block.examplemod.lunarium_deepslate_ore": "Lunarium Deepslate Ore",
+    "block.examplemod.lunarium_block": "Lunarium Block",
+    "block.examplemod.raw_lunarium_block": "Raw Lunarium Block",
+    "block.examplemod.lunarium_lamp": "Lunarium Lamp",
+    "block.examplemod.magic_block": "Magic Block",
+
+    "block.examplemod.lunarium_stairs": "Lunarium Stairs",
+    "block.examplemod.lunarium_slab": "Lunarium Slab",
+    "block.examplemod.lunarium_pressure_plate": "Lunarium Pressure Plate",
+    "block.examplemod.lunarium_button": "Lunarium Button",
+    "block.examplemod.lunarium_fence": "Lunarium Fence",
+    "block.examplemod.lunarium_fence_gate": "Lunarium Fence Gate",
+    "block.examplemod.lunarium_wall": "Lunarium Wall",
+    "block.examplemod.lunarium_door": "Lunarium Door",
+    "block.examplemod.lunarium_trapdoor": "Lunarium Trapdoor",
+
+    "creativetab.examplemod.items_tab": "Example Mod Items",
+    "creativetab.examplemod.blocks_tab": "Example Mod Blocks",
+
+    "tooltip.examplemod.magic_block": "This block is quite §MAGICAL§r",
+    "tooltip.examplemod.chisel": "This item change certain blocks",
+    "tooltip.examplemod.shift_down": "Press §eSHIFT§r for more information",
+
+    "enchantment.examplemod.lightning_striker": "Lightning Striker",
+    "item.examplemod.kohlrabi_seeds": "Kohlrabi Seeds"
+}

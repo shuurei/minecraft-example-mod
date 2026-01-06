@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "lunarium",
+  "ingredients": [
+    {
+      "item": "examplemod:lunarium"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "examplemod:lunarium_button"
+  }
+}

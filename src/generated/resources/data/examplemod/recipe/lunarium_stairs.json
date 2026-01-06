@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "lunarium",
+  "key": {
+    "#": {
+      "item": "examplemod:lunarium"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "examplemod:lunarium_stairs"
+  }
+}

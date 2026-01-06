@@ -1,0 +1,9 @@
+{
+  "values": [
+    "examplemod:lunarium_block",
+    "examplemod:raw_lunarium_block",
+    "examplemod:lunarium_ore",
+    "examplemod:lunarium_deepslate_ore",
+    "examplemod:magic_block"
+  ]
+}

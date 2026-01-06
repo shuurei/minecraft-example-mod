@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "examplemod:item/chisel"
+    },
+    "overrides": [
+        {
+            "predicate": { "examplemod:used": 0.5 },
+            "model": "examplemod:item/chisel_used"
+        }
+    ]
+}

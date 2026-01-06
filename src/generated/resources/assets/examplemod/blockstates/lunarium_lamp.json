@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "examplemod:block/lunarium_lamp_off"
+    },
+    "lit=true": {
+      "model": "examplemod:block/lunarium_lamp_on"
+    }
+  }
+}

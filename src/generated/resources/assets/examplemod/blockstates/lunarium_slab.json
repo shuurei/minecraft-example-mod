@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "examplemod:block/lunarium_slab"
+    },
+    "type=double": {
+      "model": "examplemod:block/lunarium_block"
+    },
+    "type=top": {
+      "model": "examplemod:block/lunarium_slab_top"
+    }
+  }
+}

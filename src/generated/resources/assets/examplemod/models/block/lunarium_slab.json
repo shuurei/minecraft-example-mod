@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "examplemod:block/lunarium_block",
+    "side": "examplemod:block/lunarium_block",
+    "top": "examplemod:block/lunarium_block"
+  }
+}

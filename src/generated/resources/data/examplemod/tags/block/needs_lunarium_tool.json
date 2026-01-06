@@ -1,0 +1,7 @@
+{
+  "values": [
+    "#minecraft:needs_iron_tool",
+    "minecraft:obsidian",
+    "examplemod:raw_lunarium_block"
+  ]
+}

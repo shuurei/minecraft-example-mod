@@ -1,0 +1,8 @@
+// 1.21.1	2026-01-06T00:59:59.8137182	Tags for minecraft:block mod id examplemod
+7eaf41c2bde132bffd07ddf949e617efe33ba5a3 data/examplemod/tags/block/incorrect_for_lunarium_tool.json
+2ed76be1a0fb17cd76bbe051883ad31f6ee115e7 data/examplemod/tags/block/needs_lunarium_tool.json
+1f40f29917b8c5890581b9901ac423658af16b57 data/minecraft/tags/block/fences.json
+8f68e3df1b52b541c9aa2f95f060da012295bd05 data/minecraft/tags/block/fence_gates.json
+dfb7e7516f0da8ad8c7dd4ee738a5a583a097c9d data/minecraft/tags/block/mineable/pickaxe.json
+a5ea3f792d60344eacfa57cdde6666077432dbe8 data/minecraft/tags/block/needs_iron_tool.json
+19716d472a958f3e99fcfdada2c14105c1853e97 data/minecraft/tags/block/walls.json
